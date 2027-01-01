@@ -18,7 +18,7 @@
         "tiled": "../tiled/default/install-root/usr/local/Tiled.app/Contents/MacOS/Tiled"
     },
     "author": "The Boys and Dad.",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "devDependencies": {
         "@types/koa__router": "^12.0.4",
         "clean-webpack-plugin": "4.0.0",

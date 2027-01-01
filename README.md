@@ -16,3 +16,13 @@ All contributors, tools, and AI agents must follow the rules in `.cursor/rules/`
 -   For ExcaliburJS, always use version 0.32.x guidance as described in `excaliburjs-guidance.md`.
 -   Do not use or recommend features from ExcaliburJS 0.33.0 or later.
 -   When in doubt, consult the [ExcaliburJS documentation](https://excaliburjs.com/docs/).
+
+## License
+
+Terrene is licensed under the [Apache License 2.0](LICENSE).
+
+Third-party material keeps its own license:
+
+-   The Kenney asset packs in `src/assets/` are CC0. See the `License.txt` in each pack.
+-   The RPG icons by Lorc are CC-BY 3.0. See [LorcRPG.md](src/components/items/LorcRPG/LorcRPG.md).
+-   The project was started from the [Excalibur webpack template](https://github.com/excaliburjs/template-ts-webpack), which is BSD-2-Clause.
